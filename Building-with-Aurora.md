@@ -17,6 +17,9 @@ It might be a good idea to start any build process by cleaning the workspace:
 automatically builds and uploads the library to Bintray - you just have to go to Bintray's website and confirm the publication.
 
 
+**VERY IMPORTANT:** please, ensure you have defined the **BINTRAY_CREDENTIALS_FILE** environment property (for example, on Linux, in your **~/.profile** file), or you will get errors from the Bintray plugin.
+
+
 ***
 
 
@@ -43,3 +46,6 @@ In particular, a MoonDeploy application requires these steps:
  * **build/distributions/(zip file)**
 
 0. Publish the release on GitHub
+
+
+**IMPORTANT**: if your app runs on the command line, do not forget to set the **commandLineApp** flag to *true* in the **aurora** configuration block.
